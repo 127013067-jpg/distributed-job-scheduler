@@ -1,0 +1,6 @@
+{
+  "name": "Distributed Job Scheduler",
+  "description": "Production-grade distributed asynchronous job scheduling and execution platform with PostgreSQL row-level locking, concurrent workers, dead-letter queues, and real-time observability.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
